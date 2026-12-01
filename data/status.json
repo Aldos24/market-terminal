@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:00:28Z",
+ "updated": "2026-12-01T18:06:26Z",
  "ok": 55,
  "total": 57,
  "missing": [
@@ -11,7 +11,7 @@
   "KASE"
  ],
  "last_date": {
-  "US2Y": "2026-11-30",
+  "US2Y": "2026-11-27",
   "US10Y": "2026-12-01",
   "BUND2Y": "2026-12-01",
   "DXY": "2026-12-01",
@@ -68,7 +68,7 @@
   "IJJ": "2026-12-01"
  },
  "source": {
-  "US2Y": "treasury",
+  "US2Y": "fred:DGS2",
   "US10Y": "yahoo:^TNX",
   "BUND2Y": "bundesbank_2y",
   "DXY": "yahoo:DX-Y.NYB",
