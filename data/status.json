@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:14:12Z",
+ "updated": "2026-12-09T13:38:45Z",
  "ok": 55,
  "total": 57,
  "missing": [
@@ -12,12 +12,12 @@
  ],
  "last_date": {
   "US2Y": "2026-12-08",
-  "US10Y": "2026-12-08",
-  "BUND2Y": "2026-12-08",
+  "US10Y": "2026-12-09",
+  "BUND2Y": "2026-12-09",
   "DXY": "2026-12-09",
   "EURUSD": "2026-12-09",
   "USDJPY": "2026-12-09",
-  "USDKZT": "2026-12-09",
+  "USDKZT": "2026-12-10",
   "USDRUB": "2026-12-09",
   "USDCNH": "2026-12-09",
   "NBKRATE": "2026-12-09",
@@ -69,7 +69,7 @@
  },
  "source": {
   "US2Y": "treasury",
-  "US10Y": "treasury",
+  "US10Y": "yahoo:^TNX",
   "BUND2Y": "bundesbank_2y",
   "DXY": "yahoo:DX-Y.NYB",
   "EURUSD": "yahoo:EURUSD=X",
